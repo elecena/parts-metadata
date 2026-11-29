@@ -2152457,6 +2152457,36 @@ pinout:
     name: PD7
     type: bidirectional
 ---
+name: MSPM0C110xS8YCJ
+description: ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, DSBGA-8
+datasheet: https://www.ti.com/lit/gpn/mspm0c1104
+footprint: Package_BGA:Texas_DSBGA-8_0.861x1.6mm_Layout2x4_P0.35mm
+pinout:
+  A1:
+    name: PA24
+    type: bidirectional
+  A2:
+    name: PA0
+    type: bidirectional
+  B1:
+    name: PA27
+    type: bidirectional
+  B2:
+    name: PA1/NRST
+    type: bidirectional
+  C1:
+    name: PA20/SWCLK
+    type: bidirectional
+  C2:
+    name: VDD
+    type: power_in
+  D1:
+    name: PA19/SWDIO
+    type: bidirectional
+  D2:
+    name: VSS
+    type: power_in
+---
 name: MSPM0C110xSDDF
 description: ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, SOT-23-8
 datasheet: https://www.ti.com/lit/gpn/mspm0c1104
