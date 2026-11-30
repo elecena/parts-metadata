@@ -2392404,6 +2392404,48 @@ pinout:
     name: VCC
     type: power_in
 ---
+name: MIC1551YM5
+description: IttyBitty CMOS RC 555 Type Timer/Oscillator, SOT-23-5
+datasheet: https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/MIC1551-53-IttyBitty-RC-Type-555-Timer-Oscillator-DS20006985.pdf
+footprint: Package_TO_SOT_SMD:SOT-23-5
+pinout:
+  '1':
+    name: VS
+    type: power_in
+  '2':
+    name: GND
+    type: power_in
+  '3':
+    name: OUT
+    type: output
+  '4':
+    name: TRG
+    type: input
+  '5':
+    name: THR
+    type: input
+---
+name: MIC1553YM5
+description: IttyBitty CMOS RC 555 Type Oscillator, SOT-23-5
+datasheet: https://ww1.microchip.com/downloads/aemDocuments/documents/TCG/ProductDocuments/DataSheets/MIC1551-53-IttyBitty-RC-Type-555-Timer-Oscillator-DS20006985.pdf
+footprint: Package_TO_SOT_SMD:SOT-23-5
+pinout:
+  '1':
+    name: T/T
+    type: input
+  '2':
+    name: GND
+    type: power_in
+  '3':
+    name: CS
+    type: input
+  '4':
+    name: VS
+    type: power_in
+  '5':
+    name: OUT
+    type: output
+---
 name: MN3101
 description: Clock Generator Driver/Driver for MN3000 Series BBD (bucket brigade device),
   -8V to -16V, DIP-8
