@@ -13115,6 +13115,8 @@ LM4F111H5QR	Replaced by TM4C1230H6PM, LQFP64	http://www.ti.com/lit/ds/symlink/tm
 MSP432E401Y	ARM Cortex-M4F MCU, 1024KB flash, 256KB RAM, 6KB EEPROM, 120MHz, 3.0-3.6V, TQFP-128	http://www.ti.com/lit/ds/symlink/msp432e401y.pdf
 MSPM0C110xS8YCJ	ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, DSBGA-8	https://www.ti.com/lit/gpn/mspm0c1104
 MSPM0C110xSDDF	ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, SOT-23-8	https://www.ti.com/lit/gpn/mspm0c1104
+MSPM0C110xSDGS20	ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, VSSOP-20	https://www.ti.com/lit/gpn/mspm0c1104
+MSPM0C110xSDYY	ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, TSOT-23-16	https://www.ti.com/lit/gpn/mspm0c1104
 TM4C1230C3PM	Tiva ARM 32bit CortexM4 Microcotroller, 80MHz, 32kB Flash, 12kB SRAM, 2k EEPROM, LQFP64	http://www.ti.com/lit/ds/symlink/tm4c1230c3pm.pdf
 TM4C1230D5PM	Tiva ARM 32bit CortexM4 Microcotroller, 80MHz, 64kB Flash, 24kB SRAM, 2k EEPROM, LQFP64	http://www.ti.com/lit/ds/symlink/tm4c1230d5pm.pdf
 TM4C1230E6PM	Tiva ARM 32bit CortexM4 Microcotroller, 80MHz, 128kB Flash, 32kB SRAM, 2k EEPROM, LQFP64	http://www.ti.com/lit/ds/symlink/tm4c1230e6pm.pdf
