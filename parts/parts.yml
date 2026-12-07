@@ -2152637,6 +2152637,72 @@ pinout:
     name: PA25
     type: bidirectional
 ---
+name: MSPS003FxSPW20
+description: ARM Cortex-M0+ MCU, 16/8kB flash, 1kB SRAM, 24MHz, TSSOP-20
+datasheet: https://www.ti.com/lit/gpn/mspm0c1104
+footprint: Package_SO:Texas_PW0020A_TSSOP-20_4.4x6.5mm_P0.65mm
+pinout:
+  '1':
+    name: PA26
+    type: bidirectional
+  '2':
+    name: PA27
+    type: bidirectional
+  '3':
+    name: PA28
+    type: bidirectional
+  '4':
+    name: NRST
+    type: input
+  '5':
+    name: PA4
+    type: bidirectional
+  '6':
+    name: PA11
+    type: bidirectional
+  '7':
+    name: VSS
+    type: power_in
+  '8':
+    name: PA2
+    type: bidirectional
+  '9':
+    name: VDD
+    type: power_in
+  '10':
+    name: PA6
+    type: bidirectional
+  '11':
+    name: PA0
+    type: bidirectional
+  '12':
+    name: PA1
+    type: bidirectional
+  '13':
+    name: PA17
+    type: bidirectional
+  '14':
+    name: PA18
+    type: bidirectional
+  '15':
+    name: PA19/SWDIO
+    type: bidirectional
+  '16':
+    name: PA20/SWCLK
+    type: bidirectional
+  '17':
+    name: PA22
+    type: bidirectional
+  '18':
+    name: PA23
+    type: bidirectional
+  '19':
+    name: PA24
+    type: bidirectional
+  '20':
+    name: PA25
+    type: bidirectional
+---
 name: TM4C1230C3PM
 description: Tiva ARM 32bit CortexM4 Microcotroller, 80MHz, 32kB Flash, 12kB SRAM,
   2k EEPROM, LQFP64
