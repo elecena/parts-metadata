@@ -2299257,6 +2299257,168 @@ pinout:
     name: OUT
     type: power_out
 ---
+name: LP3991-1.2
+description: 300-mA LDO, 1.2V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-1.3
+description: 300-mA LDO, 1.3V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-1.5
+description: 300-mA LDO, 1.5V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-1.7
+description: 300-mA LDO, 1.7V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-1.8
+description: 300-mA LDO, 1.8V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-2.0
+description: 300-mA LDO, 2V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-2.5
+description: 300-mA LDO, 2.5V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-2.8
+description: 300-mA LDO, 2.8V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
+name: LP3991-3.0
+description: 300-mA LDO, 3V, DSBGA-4
+datasheet: https://www.ti.com/lit/ds/symlink/lp3991.pdf
+footprint: Package_BGA:Texas_DSBGA-4_1.46x0.99mm_Layout2x2_P0.5mm
+pinout:
+  A1:
+    name: GND
+    type: power_in
+  A2:
+    name: EN
+    type: input
+  B1:
+    name: OUT
+    type: power_out
+  B2:
+    name: IN
+    type: power_in
+---
 name: LP3992-18B5
 description: LowPowerSemi, 300-mA Ultra-Low-Noise Low-IQ LDO, 1.8V, SOT-23
 datasheet: https://datasheet.lcsc.com/lcsc/2304140030_LOWPOWER-LP3992-18B5F_C324569.pdf
