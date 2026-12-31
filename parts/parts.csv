@@ -2368,6 +2368,11 @@ MCP73871-3CA	Single cell, Li-Ion/Li-Po charge management controller, 4.35V, 6h s
 MCP73871-3CC	Single cell, Li-Ion/Li-Po charge management controller, 4.35V, 6h safety timer, 3.1V LBO threshold	http://www.mouser.com/ds/2/268/22090a-52174.pdf
 MCP73871-4CA	Single cell, Li-Ion/Li-Po charge management controller, 4.40V, 6h safety timer	http://www.mouser.com/ds/2/268/22090a-52174.pdf
 MCP73871-4CC	Single cell, Li-Ion/Li-Po charge management controller, 4.40V, 6h safety timer, 3.1V LBO threshold	http://www.mouser.com/ds/2/268/22090a-52174.pdf
+S-82B2AAA-A8	2-cell Li-ion/Li-polymer battery protection IC, 4.23V overcharge, 2.70V overdischarge, charge-discharge control input, HSNT-8(1616)	https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+S-82B2AAA-I8	2-cell Li-ion/Li-polymer battery protection IC, 4.23V overcharge, 2.70V overdischarge, charge-discharge control input, SNT-8A	https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+S-82B2AAB-A8	2-cell Li-ion/Li-polymer battery protection IC, 4.16V overcharge, 2.70V overdischarge, charge-discharge control input, HSNT-8(1616)	https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+S-82B2BAA-A8	2-cell Li-ion/Li-polymer battery protection IC, 4.475V overcharge, 2.10V overdischarge, power-saving input, HSNT-8(1616)	https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+S-82B2BAA-I8	2-cell Li-ion/Li-polymer battery protection IC, 4.475V overcharge, 2.10V overdischarge, power-saving input, SNT-8A	https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
 SLM6800	1.5A, 2-Cell 8.4V, standalone switch-mode Li-Ion Charger, 5Vin, 750kHz, QFN-16	https://datasheet.lcsc.com/lcsc/1912111437_SOLA-IC-SLM6800_C388594.pdf
 TP4056-42-ESOP8	1A Standalone Linear Li-ion/LiPo single-cell battery charger, 4.2V ±1% charge voltage, VCC = 4.0..8.0V, SOIC-8 (SOP-8)	https://www.lcsc.com/datasheet/lcsc_datasheet_2410121619_TOPPOWER-Nanjing-Extension-Microelectronics-TP4056-42-ESOP8_C16581.pdf
 TP4057	Constant-current/constant-voltage linear charger for single cell lithium-ion batteries with 2.9V Trickle Charge, 4.5V to 6.5V VDD, -40 to +85 degree Celsius, TSOT-23-6	http://toppwr.com/uploadfile/file/20230304/640302a47b738.pdf
