@@ -115647,6 +115647,170 @@ pinout:
     name: V_{SS}
     type: passive
 ---
+name: S-82B2AAA-A8
+description: 2-cell Li-ion/Li-polymer battery protection IC, 4.23V overcharge, 2.70V
+  overdischarge, charge-discharge control input, HSNT-8(1616)
+datasheet: https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+footprint: Package_SON:ABLIC_HSNT-8-1EP_1.6x1.6mm_P0.4mm_EP0.65x1.4mm
+pinout:
+  '1':
+    name: CTL/PS
+    type: input
+  '2':
+    name: VM
+    type: input
+  '3':
+    name: CO
+    type: output
+  '4':
+    name: DO
+    type: output
+  '5':
+    name: VINI
+    type: input
+  '6':
+    name: VSS
+    type: power_in
+  '7':
+    name: VC
+    type: input
+  '8':
+    name: VDD
+    type: power_in
+  '9':
+    name: EP
+    type: passive
+---
+name: S-82B2AAA-I8
+description: 2-cell Li-ion/Li-polymer battery protection IC, 4.23V overcharge, 2.70V
+  overdischarge, charge-discharge control input, SNT-8A
+datasheet: https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+footprint: Package_SON:ABLIC_SNT-8A_2.23x1.97mm_P0.5mm
+pinout:
+  '1':
+    name: CTL/PS
+    type: input
+  '2':
+    name: VM
+    type: input
+  '3':
+    name: CO
+    type: output
+  '4':
+    name: DO
+    type: output
+  '5':
+    name: VINI
+    type: input
+  '6':
+    name: VSS
+    type: power_in
+  '7':
+    name: VC
+    type: input
+  '8':
+    name: VDD
+    type: power_in
+---
+name: S-82B2AAB-A8
+description: 2-cell Li-ion/Li-polymer battery protection IC, 4.16V overcharge, 2.70V
+  overdischarge, charge-discharge control input, HSNT-8(1616)
+datasheet: https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+footprint: Package_SON:ABLIC_HSNT-8-1EP_1.6x1.6mm_P0.4mm_EP0.65x1.4mm
+pinout:
+  '1':
+    name: CTL/PS
+    type: input
+  '2':
+    name: VM
+    type: input
+  '3':
+    name: CO
+    type: output
+  '4':
+    name: DO
+    type: output
+  '5':
+    name: VINI
+    type: input
+  '6':
+    name: VSS
+    type: power_in
+  '7':
+    name: VC
+    type: input
+  '8':
+    name: VDD
+    type: power_in
+  '9':
+    name: EP
+    type: passive
+---
+name: S-82B2BAA-A8
+description: 2-cell Li-ion/Li-polymer battery protection IC, 4.475V overcharge, 2.10V
+  overdischarge, power-saving input, HSNT-8(1616)
+datasheet: https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+footprint: Package_SON:ABLIC_HSNT-8-1EP_1.6x1.6mm_P0.4mm_EP0.65x1.4mm
+pinout:
+  '1':
+    name: CTL/PS
+    type: input
+  '2':
+    name: VM
+    type: input
+  '3':
+    name: CO
+    type: output
+  '4':
+    name: DO
+    type: output
+  '5':
+    name: VINI
+    type: input
+  '6':
+    name: VSS
+    type: power_in
+  '7':
+    name: VC
+    type: input
+  '8':
+    name: VDD
+    type: power_in
+  '9':
+    name: EP
+    type: passive
+---
+name: S-82B2BAA-I8
+description: 2-cell Li-ion/Li-polymer battery protection IC, 4.475V overcharge, 2.10V
+  overdischarge, power-saving input, SNT-8A
+datasheet: https://www.ablic.com/en/doc/datasheet/battery_protection/S82B2A_B_E.pdf
+footprint: Package_SON:ABLIC_SNT-8A_2.23x1.97mm_P0.5mm
+pinout:
+  '1':
+    name: CTL/PS
+    type: input
+  '2':
+    name: VM
+    type: input
+  '3':
+    name: CO
+    type: output
+  '4':
+    name: DO
+    type: output
+  '5':
+    name: VINI
+    type: input
+  '6':
+    name: VSS
+    type: power_in
+  '7':
+    name: VC
+    type: input
+  '8':
+    name: VDD
+    type: power_in
+---
 name: SLM6800
 description: 1.5A, 2-Cell 8.4V, standalone switch-mode Li-Ion Charger, 5Vin, 750kHz,
   QFN-16
